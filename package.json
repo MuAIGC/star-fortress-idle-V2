@@ -1,0 +1,17 @@
+{
+  "name": "star-fortress-idle-v2",
+  "version": "3.5.3",
+  "description": "守护地球 — a clean idle tower-defense game: Earth at the center of a zoomable starfield canvas.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/",
+    "lint": "node scripts/check.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
